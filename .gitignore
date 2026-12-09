@@ -1,0 +1,12 @@
+# virtual environment
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# the model is downloaded with the curl command in the README
+*.task
+
+# macOS
+.DS_Store
